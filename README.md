@@ -6,7 +6,7 @@ Aspiring professional currently pursuing a BBA in Finance & International Busine
    - [Stage 1: Executive brief](docs/briefs/2026-10-30-sawmill-machinery-hedge-brief.md)
    - [Stage 2: Model spec](capabilities/fx-hedging/spec.md)
    - [Stage 3: Workbook](capabilities/fx-hedging/model.xlsx)
-   - [Stage 3: Build audit](analysis/2026-11-20-sawmill-machinery-build-audit-analysis.m)
+   - [Stage 3: Build audit](analysis/2026-11-20-sawmill-machinery-build-audit-analysis.md)
    - [Stage 4: Market data](data/2026-11-20-sawmill-machinery-market-data-memo.md)
    - [Stage 5: Raw LLM output](analysis/stage5-raw-llm-output.md)
    - [Stage 5: Validation](analysis/2026-12-10-sawmill-machinery-validation-analysis.md)
