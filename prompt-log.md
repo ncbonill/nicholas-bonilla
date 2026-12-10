@@ -12,3 +12,13 @@
 - **What I asked:** Finish Stage 5 and its links, with my professor's permission to use AI: the validation analysis, CFO decision memo, README project section and this entry.
 - **What you produced:** The decision memo, comparison table, diagnoses, step-by-step verification, spec retrospective, README links and this entry.
 - **What was wrong and how it was caught:** My first uploads lost headings and tables and included an example prompt I had not used. A repository scan caught this, and the files were rebuilt. The November 27 prompt was not saved.
+
+
+### Earlier stages (note added 2026-12-10)
+
+This note is a pointer to existing records, not an entry written at the time.
+
+- **Stage 2 (spec review):** logged in [the FX hedging prompt log](capabilities/fx-hedging/prompt-log.md).
+- **Stage 3 (workbook build and corrections):** logged in the same file.
+- **Stage 4 (market data):** logged in the same file.
+- **Stage 1 (brief) and the November 27 Stage 5 LLM run:** I have no saved prompt log for these.
